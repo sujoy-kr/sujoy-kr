@@ -8,8 +8,8 @@ Currently a full-stack JavaScript developer with 3 years of experience, speciali
 Name        : Sujoy Karmakar
 Location    : Dhaka, Bangladesh (Open to remote/global roles)
 Email       : thesujoykr@gmail.com
-Portflio    : [https://dribbble.com/sujoykr](https://sujoykr.pages.dev/)
-LinkedIn    : [https://www.linkedin.com/in/sujoykarmakar](https://www.linkedin.com/in/sujoykarmakar)
+Portflio    : https://sujoykr.pages.dev
+LinkedIn    : https://www.linkedin.com/in/sujoykarmakar
 ```
 
 ## Skills Snapshot
